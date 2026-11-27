@@ -66,7 +66,7 @@ export const CONFIG: Config = {
   maxHoldSlots: 30,
   flowSlots: 10,
   exitFlowSol: 1.0,
-  targetCoins: 24,
+  targetCoins: 26,
   windowSeconds: 21_600,
   newEntriesPerBatch: 1,
   buySlippageBps: 10_000,
